@@ -1,0 +1,121 @@
+*,
+*::after,
+*::before {
+  -webkit-box-sizing: border-box;
+  box-sizing: border-box;
+}
+
+:global(body) {
+  --text-color: #f0f0f0;
+  --background-color: #5f5c58;
+  --link-color: #e2bd7d;
+  --link-hover-color: #e2bd7d;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  color: #ddd;
+  color: var(--text-color);
+  background: #000;
+  background: var(--background-color);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-size: 15px;
+  height: 100vh;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.demo {
+  height: 100vh;
+  width: 100vw;
+  position: relative;
+}
+
+main {
+  position: relative;
+  height: 100%;
+  width: 100%;
+}
+
+header {
+  position: absolute;
+  bottom: 2vw;
+  left: 2vw;
+  display: inline-block;
+  margin: 0 1em 0.5em 0;
+  padding: 1rem 3rem 1rem 1rem;
+  z-index: 10;
+  max-width: 50vw;
+  color: #5f5c58;
+}
+
+header b {
+  font-weight: 900;
+  color: #3399ff;
+}
+
+header h1 {
+  font-size: 3rem;
+  margin: 0;
+  padding: 0;
+}
+
+header h2 {
+  font-size: 1.2rem;
+  font-weight: bolder;
+  color: #3399ff;
+}
+
+header span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  display: block;
+}
+
+header button {
+  border: 0;
+  background: #3399ff;
+  color: white;
+  border-radius: 0.5rem;
+  font-weight: bold;
+  font-size: 1.2rem;
+  margin: 1rem 0;
+  padding: 0.3rem 0.6rem;
+  cursor: pointer;
+}
+
+header button:hover {
+  background: #2288ee;
+}
+
+.overlay {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: 5;
+  background: radial-gradient(transparent, white);
+}
+
+.content {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+#scene {
+  width: 100%;
+  height: 100%;
+}
+
+@media (max-width: 768px) {
+  header {
+    max-width: 80vw;
+  }
+  
+  header h1 {
+    font-size: 2rem;
+  }
+}
